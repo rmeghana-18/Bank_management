@@ -20,10 +20,10 @@ CREATE TABLE transactions (
     action ENUM('credit','debit'),
 
 -- Sample data
-INSERT INTO admin VALUES ('hari', 'hari123');
+INSERT INTO admin VALUES ('megha', 'megha798');
 
 INSERT INTO users VALUES
-(978654321, 'harikrishna', 'savings', 3087, 801.00),
-(978654322, 'sai', 'current', 7777, 500.00),
-(978654323, 'mani', 'savings', 9999, 300.00),
-(978654324, 'nandini', 'savings', 9999, 0.00);
+(978654321, 'ashwini', 'savings', 3087, 801.00),
+(978654322, 'sai Meghana', 'current', 7777, 500.00),
+(978654323, 'Sai Sri', 'savings', 9999, 300.00),
+(978654324, 'Sweety', 'savings', 9999, 0.00);
